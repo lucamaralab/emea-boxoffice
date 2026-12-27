@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-27T15:07:36Z",
+  "updated_at": "2026-12-27T15:20:34Z",
   "records": [
+    {
+      "date": "2026-12-27",
+      "market": "DE",
+      "market_name": "Germany",
+      "currency": "EUR",
+      "source": "sample",
+      "rank": 1,
+      "title": "Film A",
+      "release_date": "2026-12-18",
+      "day_since_release": 9,
+      "daily_gross": 520000,
+      "cum_gross": 4550000,
+      "theaters": 510
+    },
+    {
+      "date": "2026-12-27",
+      "market": "ES",
+      "market_name": "Spain",
+      "currency": "EUR",
+      "source": "sample",
+      "rank": 1,
+      "title": "Film B",
+      "release_date": "2026-12-25",
+      "day_since_release": 2,
+      "daily_gross": 210000,
+      "cum_gross": 620000,
+      "theaters": 310
+    },
     {
       "date": "2026-12-27",
       "market": "FR",
@@ -42,6 +70,20 @@
       "daily_gross": 265000,
       "cum_gross": 265000,
       "theaters": 330
+    },
+    {
+      "date": "2026-12-27",
+      "market": "NL",
+      "market_name": "Netherlands",
+      "currency": "EUR",
+      "source": "sample",
+      "rank": 2,
+      "title": "Film A",
+      "release_date": "2026-12-18",
+      "day_since_release": 9,
+      "daily_gross": 95000,
+      "cum_gross": 840000,
+      "theaters": 140
     },
     {
       "date": "2026-12-27",

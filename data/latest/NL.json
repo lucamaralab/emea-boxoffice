@@ -1,0 +1,21 @@
+{
+  "market": "NL",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T15:20:34Z",
+  "rows": [
+    {
+      "date": "2026-12-27",
+      "market": "NL",
+      "market_name": "Netherlands",
+      "currency": "EUR",
+      "source": "sample",
+      "rank": 2,
+      "title": "Film A",
+      "release_date": "2026-12-18",
+      "day_since_release": 9,
+      "daily_gross": 95000,
+      "cum_gross": 840000,
+      "theaters": 140
+    }
+  ]
+}
