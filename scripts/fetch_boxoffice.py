@@ -18,10 +18,31 @@ HISTORY_PATH = ROOT / "data" / "history" / "boxoffice_history.json"
 LATEST_DIR = ROOT / "data" / "latest"
 
 MARKETS = {
+    # Principali / Europa occidentale
     "IT": {"name": "Italy", "currency": "EUR", "slug": "Italy"},
-    "UK": {"name": "United Kingdom", "currency": "GBP", "slug": "United-Kingdom"},
     "FR": {"name": "France", "currency": "EUR", "slug": "France"},
     "DE": {"name": "Germany", "currency": "EUR", "slug": "Germany"},
+    "ES": {"name": "Spain", "currency": "EUR", "slug": "Spain"},
+    "PT": {"name": "Portugal", "currency": "EUR", "slug": "Portugal"},
+    "NL": {"name": "Netherlands", "currency": "EUR", "slug": "Netherlands"},
+    "BE": {"name": "Belgium", "currency": "EUR", "slug": "Belgium"},
+    "AT": {"name": "Austria", "currency": "EUR", "slug": "Austria"},
+    "CH": {"name": "Switzerland", "currency": "CHF", "slug": "Switzerland"},
+    "IE": {"name": "Ireland", "currency": "EUR", "slug": "Ireland"},
+    "UK": {"name": "United Kingdom", "currency": "GBP", "slug": "United-Kingdom"},
+
+    # Nordics
+    "SE": {"name": "Sweden", "currency": "SEK", "slug": "Sweden"},
+    "NO": {"name": "Norway", "currency": "NOK", "slug": "Norway"},
+    "DK": {"name": "Denmark", "currency": "DKK", "slug": "Denmark"},
+    "FI": {"name": "Finland", "currency": "EUR", "slug": "Finland"},
+
+    # Europa centrale e orientale / Mediterraneo
+    "PL": {"name": "Poland", "currency": "PLN", "slug": "Poland"},
+    "CZ": {"name": "Czech Republic", "currency": "CZK", "slug": "Czech-Republic"},
+    "HU": {"name": "Hungary", "currency": "HUF", "slug": "Hungary"},
+    "RO": {"name": "Romania", "currency": "RON", "slug": "Romania"},
+    "GR": {"name": "Greece", "currency": "EUR", "slug": "Greece"},
 }
 
 HEADERS = {
@@ -145,6 +166,9 @@ def sample_records(report_date: str) -> list[BoxOfficeRecord]:
         ("IT", "Film B", "2026-12-26", 2, 265000, 265000, 330),
         ("UK", "Film A", "2026-12-18", 1, 590000, 5120000, 540),
         ("FR", "Film A", "2026-12-18", 1, 480000, 4210000, 490),
+        ("DE", "Film A", "2026-12-18", 1, 520000, 4550000, 510),
+        ("ES", "Film B", "2026-12-25", 1, 210000, 620000, 310),
+        ("NL", "Film A", "2026-12-18", 2, 95000, 840000, 140),
     ]
     out: list[BoxOfficeRecord] = []
     for market, title, rel, rank, daily, cum, theaters in seed:
