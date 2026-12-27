@@ -120,12 +120,12 @@ def fetch_market_the_numbers(market_code: str, report_date: str) -> list[BoxOffi
     """
     meta = MARKETS[market_code]
     # Calcola il venerdì del weekend più recente rispetto a report_date
-dt = datetime.strptime(report_date, "%Y-%m-%d").date()
-# In Python lunedì=0, ..., venerdì=4, domenica=6
-days_since_friday = (dt.weekday() - 4) % 7
-# Se oggi è venerdì/sabato/domenica, The Numbers pubblica di solito il weekend precedente
-friday = dt.fromordinal(dt.toordinal() - days_since_friday - (7 if days_since_friday < 3 else 0))
-url = f"https://www.the-numbers.com/box-office-chart/weekend/{friday.strftime('%Y/%m/%d')}/{meta['slug']}"
+    dt = datetime.strptime(report_date, "%Y-%m-%d").date()
+    # In Python lunedì=0, ..., venerdì=4, domenica=6
+    days_since_friday = (dt.weekday() - 4) % 7
+    # Se oggi è venerdì/sabato/domenica, The Numbers pubblica di solito il weekend precedente
+    friday = dt.fromordinal(dt.toordinal() - days_since_friday - (7 if days_since_friday < 3 else 0))
+    url = f"https://www.the-numbers.com/box-office-chart/weekend/{friday.strftime('%Y/%m/%d')}/{meta['slug']}"
     html = fetch_html(url)
     soup = BeautifulSoup(html, "html.parser")
 
