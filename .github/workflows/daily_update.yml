@@ -29,5 +29,3 @@ jobs:
           else
             echo "Nessuna cartella data/ creata."
           fi
-      - name: Test live scraping (IT only, dry check)
-        run: python scripts/fetch_boxoffice.py --markets IT || true
