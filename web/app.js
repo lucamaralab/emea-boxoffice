@@ -47,13 +47,14 @@ function renderChart(records, market, filmA, filmB, metric) {
   const sA = seriesForFilm(records, market, filmA, metric);
   const sB = seriesForFilm(records, market, filmB, metric);
 
-  const labels = Array.from(new Set([
-    ...sA.map(p => `Giorno ${p.x}`),
-    ...sB.map(p => `Giorno ${p.x}`)
-  ]));
+const days = Array.from(new Set([
+  ...sA.map(p => Number(p.x)),
+  ...sB.map(p => Number(p.x))
+])).sort((a, b) => a - b);
 
-  const mapA = new Map(sA.map(p => [`Giorno ${p.x}`, p.y]));
-  const mapB = new Map(sB.map(p => [`Giorno ${p.x}`, p.y]));
+const labels = days.map(d => `Giorno ${d}`);
+const mapA = new Map(sA.map(p => [Number(p.x), p.y]));
+const mapB = new Map(sB.map(p => [Number(p.x), p.y]));
 
   if (chartInstance) chartInstance.destroy();
 
@@ -64,13 +65,13 @@ function renderChart(records, market, filmA, filmB, metric) {
       datasets: [
         {
           label: filmA || "Film A",
-          data: labels.map(l => mapA.get(l) ?? null),
+          data: days.map(d => mapA.get(d) ?? null),
           borderColor: "#38bdf8",
           tension: 0.25
         },
         {
           label: filmB || "Film B",
-          data: labels.map(l => mapB.get(l) ?? null),
+          data: days.map(d => mapB.get(d) ?? null),
           borderColor: "#f472b6",
           tension: 0.25
         }
