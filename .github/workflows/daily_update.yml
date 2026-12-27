@@ -31,3 +31,21 @@ jobs:
           fi
       - name: Test live scraping (IT only)
         run: python scripts/fetch_boxoffice.py --markets IT || true
+      - name: Inspect The Numbers IT response
+        run: |
+          python - <<'EOF'
+          import requests
+          from bs4 import BeautifulSoup
+
+          url = "https://www.the-numbers.com/box-office-chart/weekend/2026/12/18/Italy"
+          headers = {"User-Agent": "Mozilla/5.0"}
+          r = requests.get(url, headers=headers, timeout=20)
+          print("STATUS:", r.status_code, "FINAL_URL:", r.url, "BYTES:", len(r.text))
+          soup = BeautifulSoup(r.text, "html.parser")
+          tables = soup.find_all("table")
+          print("TABLES:", len(tables))
+          for i, t in enumerate(tables[:3]):
+              rows = t.find_all("tr")
+              first_cols = [c.get_text(" ", strip=True) for c in rows[0].find_all(["th", "td"])] if rows else []
+              print(f"Table {i}: rows={len(rows)} header={first_cols[:8]}")
+          EOF
