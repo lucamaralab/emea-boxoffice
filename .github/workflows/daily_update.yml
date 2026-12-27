@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
-      - run: python scripts/fetch_boxoffice.py
+- run: python scripts/fetch_boxoffice.py --sample
             - name: Commit updated JSON
         run: |
           git config user.name "github-actions[bot]"
