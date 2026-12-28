@@ -1,10 +1,10 @@
 {
   "market": "DE",
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27T16:31:26Z",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T07:19:43Z",
   "rows": [
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "market": "DE",
       "market_name": "Germany",
       "currency": "EUR",
@@ -12,7 +12,7 @@
       "rank": 1,
       "title": "Film A",
       "release_date": "2026-12-18",
-      "day_since_release": 9,
+      "day_since_release": 10,
       "daily_gross": 520000,
       "cum_gross": 4550000,
       "theaters": 510
