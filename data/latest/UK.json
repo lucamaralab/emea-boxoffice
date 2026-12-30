@@ -1,10 +1,10 @@
 {
   "market": "UK",
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T07:14:10Z",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:59:32Z",
   "rows": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "market": "UK",
       "market_name": "United Kingdom",
       "currency": "GBP",
@@ -12,7 +12,7 @@
       "rank": 1,
       "title": "Film A",
       "release_date": "2026-12-18",
-      "day_since_release": 11,
+      "day_since_release": 12,
       "daily_gross": 590000,
       "cum_gross": 5120000,
       "theaters": 540

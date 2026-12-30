@@ -1,10 +1,10 @@
 {
   "market": "IT",
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T07:14:10Z",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:59:32Z",
   "rows": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "market": "IT",
       "market_name": "Italy",
       "currency": "EUR",
@@ -12,13 +12,13 @@
       "rank": 1,
       "title": "Film A",
       "release_date": "2026-12-18",
-      "day_since_release": 11,
+      "day_since_release": 12,
       "daily_gross": 410000,
       "cum_gross": 3400000,
       "theaters": 410
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "market": "IT",
       "market_name": "Italy",
       "currency": "EUR",
@@ -26,7 +26,7 @@
       "rank": 2,
       "title": "Film B",
       "release_date": "2026-12-26",
-      "day_since_release": 3,
+      "day_since_release": 4,
       "daily_gross": 265000,
       "cum_gross": 265000,
       "theaters": 330

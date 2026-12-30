@@ -1,10 +1,10 @@
 {
   "market": "ES",
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T07:14:10Z",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:59:32Z",
   "rows": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "market": "ES",
       "market_name": "Spain",
       "currency": "EUR",
@@ -12,7 +12,7 @@
       "rank": 1,
       "title": "Film B",
       "release_date": "2026-12-25",
-      "day_since_release": 4,
+      "day_since_release": 5,
       "daily_gross": 210000,
       "cum_gross": 620000,
       "theaters": 310
